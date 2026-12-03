@@ -1,7 +1,9 @@
 ##An installer that automatically replaces localization files to simplify the process##
 
 [Text Asset Decrypter (python)](https://github.com/chmonyuga/Silksong-Ukrainian-Translation/blob/main/descrypt%20and%20scrypt.py)
+
 [Source Code](https://github.com/chmonyuga/Silksong-Ukrainian-Translation/blob/main/installer%20code.py)
+
 [Mod-link (Nexus)](https://www.nexusmods.com/hollowknightsilksong/mods/1311)
 
 ##What this installer does?##
