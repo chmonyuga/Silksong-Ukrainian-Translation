@@ -11,7 +11,9 @@
 The .exe file was created using PyInstaller:
 
 ```python -m PyInstaller --onefile --noconsole --name installer --add-data "payload;payload" installer.py```
+
 The program operates completely offline. It does not make any network requests or collect user data
+
 
 The installer simply replaces three files:
 1. resources.assets
