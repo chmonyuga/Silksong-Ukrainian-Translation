@@ -1,6 +1,6 @@
 <h2>An installer that automatically replaces localization files to simplify the process</h2>
 
-[Text Asset Decrypter (python)](https://github.com/chmonyuga/Silksong-Ukrainian-Translation/blob/main/descrypt%20and%20scrypt.py)
+[Text Asset Decrypter (python)](https://github.com/chmonyuga/Silksong-Ukrainian-Translation/blob/main/decrypt%20and%20encrypt.py)
 
 [Source Code](https://github.com/chmonyuga/Silksong-Ukrainian-Translation/blob/main/installer%20code.py)
 
