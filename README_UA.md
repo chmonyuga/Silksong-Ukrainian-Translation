@@ -1,4 +1,4 @@
-<h2>Установник локалізації, який автоматично заміняє потрібні файли, прощуючи процес завантаження</h2>
+<h2>Установник локалізації, який автоматично заміняє потрібні файли, спрощуючи процес завантаження</h2>
 
 [Text Asset Decrypter (python)](https://github.com/chmonyuga/Silksong-Ukrainian-Translation/blob/main/descrypt%20and%20scrypt.py)
 
