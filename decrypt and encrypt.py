@@ -2,9 +2,9 @@ import base64
 from Crypto.Cipher import AES
 from Crypto.Util.Padding import unpad
 
-key = b"UKu52ePUBwetZ9wNX88o54dnfKRu0T1l"   # 32 байта
+key = b"UKu52ePUBwetZ9wNX88o54dnfKRu0T1l"   # ключ на 32 байти
 
-text = open(r"C:\Users\user\Desktop\EN_.bytes", "rb").read().strip()
+text = open(r"C:\Users\user\Desktop\EN_.bytes", "rb").read().strip()    # вказати шлях де лежить оригінальний файл
 data = base64.b64decode(text)
 print("После base64:", len(data), "байт, остаток от деления на 16:", len(data) % 16)
 
@@ -68,7 +68,7 @@ from Crypto.Cipher import AES
 from Crypto.Util.Padding import pad, unpad
 
 key = b"UKu52ePUBwetZ9wNX88o54dnfKRu0T1l"
-orig_path = r"C:\Users\user\Desktop\EN_.bytes"
+orig_path = r"C:\Users\user\Desktop\EN_.bytes"    # оригінальний файл
 
 cipher = AES.new(key, AES.MODE_ECB)
 
@@ -79,6 +79,6 @@ check = base64.b64encode(cipher.encrypt(pad(plain, AES.block_size)))
 print("Круг сходится:", check == orig)
 
 # сборка изменённого файла
-edited = open("target_new.bin", "rb").read()    # твой отредактированный файл
+edited = open("target_new.bin", "rb").read()    # промужний файл у зрозумілому вигляді
 out = base64.b64encode(cipher.encrypt(pad(edited, AES.block_size)))
-open("EN_.bytes", "wb").write(out)           # без переводов строк в конце
+open("EN_.bytes", "wb").write(out)           # як назвати готовий файл
