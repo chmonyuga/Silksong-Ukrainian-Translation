@@ -7,6 +7,7 @@
 [Mod-link (Nexus)](https://www.nexusmods.com/hollowknightsilksong/mods/1311)
 
 <h2>Як це працює?</h2>
+
 Файл .ехе було створено за допомогою PyInstaller:
 
 ```python -m PyInstaller --onefile --noconsole --name installer --add-data "payload;payload" installer.py```
