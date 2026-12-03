@@ -16,7 +16,7 @@ The program operates completely offline. It does not make any network requests o
 
 ============
 
-The installer simply replaces three files:
+The installer only replaces three files:
 1. resources.assets
 2. resources.assets.resS
 3. StreamingAssets
