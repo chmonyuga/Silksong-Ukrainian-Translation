@@ -1,4 +1,4 @@
-##An installer that automatically replaces localization files to simplify the process##
+<h2>An installer that automatically replaces localization files to simplify the process</h2>
 
 [Text Asset Decrypter (python)](https://github.com/chmonyuga/Silksong-Ukrainian-Translation/blob/main/descrypt%20and%20scrypt.py)
 
@@ -6,7 +6,7 @@
 
 [Mod-link (Nexus)](https://www.nexusmods.com/hollowknightsilksong/mods/1311)
 
-##What this installer does?##
+<h2>What this installer does?</h2>
 
 The installer simply replaces three files:
 1. resources.assets
