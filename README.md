@@ -20,3 +20,5 @@ an additional file «manifest.json» is created to make it easier to return the 
 
 The code for creating an asset follows this algorithm:
 Decrypt the original asset into readable text >>> perform automatic replacements using UkrainianTranslation.txt >>> re-encrypt the file back into an XML table and compare its size before and after the changes
+
+Thanks to w_fram (wl _frm on X) for helping create all the .py files
