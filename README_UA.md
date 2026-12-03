@@ -1,7 +1,9 @@
 <h2>Установник локалізації, який автоматично заміняє потрібні файли, прощуючи процес завантаження</h2>
 
 [Text Asset Decrypter (python)](https://github.com/chmonyuga/Silksong-Ukrainian-Translation/blob/main/descrypt%20and%20scrypt.py)
+
 [Source Code](https://github.com/chmonyuga/Silksong-Ukrainian-Translation/blob/main/installer%20code.py)
+
 [Mod-link (Nexus)](https://www.nexusmods.com/hollowknightsilksong/mods/1311)
 
 <h2>Як це працює?</h2>
@@ -18,3 +20,5 @@ C:\Program Files (x86)\Steam\steamapps\common\Hollow Knight Silksong\Hollow Knig
 
 Код для розшифровки текстових таблиць працює за алгоритмом:
 Оригінальний asset розшифровується та виводиться як зрозумілий текст >>> виконується автоматична заміна тексту з готового файлу перекладу UkrainianTranslation.txt >>> XML-таблиці знову збираються у зрозумілий для гри вигляд та порівнюється розмір файлу до та після змін
+
+Дуже вдячний w_fram (wl _frm on X) за допомогу в створенні .py-файлів
