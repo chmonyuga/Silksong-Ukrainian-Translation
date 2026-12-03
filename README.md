@@ -33,4 +33,6 @@ The code for creating an asset follows this algorithm:
 
 ============
 
+```Note: Code comments are written in Russian and Ukrainian for the target audience; the code logic is standard file manipulation```
+
 Thanks to w_fram (wl _frm on X) for helping create all the .py files
